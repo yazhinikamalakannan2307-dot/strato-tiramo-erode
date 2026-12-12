@@ -1,0 +1,77 @@
+import type { Product, Principle, GalleryImage } from '../types'
+
+export const site = {
+  brand: 'STRATO TIRAMO',
+  tagline: 'A Taste of Italy',
+  heroLine: 'Indulge in every layer.',
+  heroSub: 'Premium Italian-inspired Tiramisu, handcrafted in small batches in Erode, Tamil Nadu.',
+  established: 'EST. 2024 · ERODE, TAMIL NADU',
+  story: {
+    kicker: 'OUR STORY',
+    title: 'Layers of passion, made by hand.',
+    paragraphs: [
+      'STRATO TIRAMO began with a simple obsession: the perfect spoonful. The exact moment espresso-soaked sponge, silky mascarpone and a dusting of cocoa come together.',
+      'We build every dessert layer by layer, in small batches, with ingredients we would happily serve at our own table. Nothing rushed. Nothing artificial. Just honest craft you can taste.',
+      'From our kitchen in Erode, we deliver chilled happiness across the city — one cup, one spoon, one quiet moment at a time.',
+    ],
+  },
+  philosophy: {
+    kicker: 'OUR PHILOSOPHY',
+    title: 'Simple things, done exceptionally well.',
+    intro: 'Great tiramisu does not need shortcuts. It needs patience, restraint and respect for the ingredients.',
+  },
+  principles: [
+    { number: '01', title: 'Real Mascarpone', text: 'Rich, fresh and never powdered. The backbone of every silky layer.', icon: 'milk' },
+    { number: '02', title: 'Slow Brewed Espresso', text: 'Bold enough to sing through the cream, gentle enough to stay balanced.', icon: 'coffee' },
+    { number: '03', title: 'Made Fresh Daily', text: 'Small batches, chilled carefully, delivered at their best.', icon: 'clock' },
+    { number: '04', title: 'Honest Ingredients', text: 'No preservatives, no shortcuts — just everything you can pronounce.', icon: 'leaf' },
+  ] satisfies Principle[],
+  products: [
+    {
+      id: 'classic',
+      name: 'Classic Tiramisu',
+      tagline: 'The original masterpiece',
+      description: 'Espresso-soaked sponge, fresh mascarpone cream and a snowfall of cocoa. The one that started it all.',
+      notes: ['Espresso', 'Mascarpone', 'Cocoa'],
+      image: '/assets/images/flavour_classic_tiramisu_1795255132730.jpg',
+      accent: '#8c5a3c',
+      price: 'Price Upon Request',
+    },
+    {
+      id: 'chocolate',
+      name: 'Chocolate Tiramisu',
+      tagline: 'For the chocoholics',
+      description: 'Dark chocolate folded into the cream, chocolate sponge and shavings of premium cocoa. Deep, dark, divine.',
+      notes: ['Dark Chocolate', 'Cocoa', 'Mascarpone'],
+      image: '/assets/images/flavour_chocolate_tiramisu_1795255132789.jpg',
+      accent: '#5a3427',
+      price: 'Price Upon Request',
+    },
+    {
+      id: 'biscoff',
+      name: 'Biscoff Tiramisu',
+      tagline: 'A spiced, caramel twist',
+      description: 'Lotus Biscoff layers, warm spice and caramel notes with our signature mascarpone. Comfort in a cup.',
+      notes: ['Biscoff', 'Caramel', 'Spice'],
+      image: '/assets/images/flavour_biscoff_tiramisu_1795255133208.jpg',
+      accent: '#a8703a',
+      price: 'Price Upon Request',
+    },
+  ] satisfies Product[],
+  gallery: [
+    { src: '/assets/images/ig_spoon_moment_1795255132645.jpg', alt: 'Spoon moment', label: 'The first spoonful' },
+    { src: '/assets/images/intro_layered_craft_1795255133233.jpg', alt: 'Layered craft', label: 'Layer by layer' },
+    { src: '/assets/images/hero_tiramisu_editorial_1795255133026.jpg', alt: 'Tiramisu editorial', label: 'Our signature' },
+    { src: '/assets/images/ig_cocoa_atelier_1795255133017.jpg', alt: 'Cocoa atelier', label: 'Cocoa atelier' },
+    { src: '/assets/images/experience_parallax_banner_1795255133792.jpg', alt: 'Tiramisu banner', label: 'Made fresh daily' },
+  ] satisfies GalleryImage[],
+  contact: {
+    address: 'Address to be updated · Erode, Tamil Nadu, India',
+    mapsUrl: 'https://maps.google.com/?q=Erode,+Tamil+Nadu,+India',
+    whatsapp: 'WhatsApp Contact Placeholder (Configurable)',
+    whatsappNumber: '',
+    instagram: '@strato_tiramo_',
+    instagramUrl: 'https://www.instagram.com/strato_tiramo_/',
+    hours: 'Hours to be updated',
+  },
+}
