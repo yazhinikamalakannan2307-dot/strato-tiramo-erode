@@ -1,7 +1,7 @@
 services:
   - type: web
     runtime: static
-    name: strato-tiramo-erode
+    name: strato-tiramo-erode-2307
     branch: main
     autoDeployTrigger: commit
     buildCommand: npm ci && npm run build
